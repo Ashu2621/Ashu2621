@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ashutosh-backend"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/as5768202"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" alt="LeetCode" /></a>
+  <a href="https://ashu2621.github.io"><img src="https://img.shields.io/badge/Portfolio-ashu2621.github.io-2F81F7?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ## About me
@@ -18,7 +19,8 @@ I build production-grade backend systems and own them end to end—from API desi
 - 🔭 Currently building production-shaped AI systems: [Ops Copilot](https://github.com/Ashu2621/ops-copilot), [Weather Advisory Bot](https://github.com/Ashu2621/weather-advisory-bot) and [LMOps](https://github.com/Ashu2621/lmops).
 - ⚙️ Focused on distributed systems, concurrency, idempotency, security, and observability.
 - 🤖 Working with tool calling, RAG, MCP, guardrails, evaluation, and human-in-the-loop approval.
-- 🎓 AI Evaluation Fellow at Handshake and postgraduate learner at Scaler Neovarsity / Woolf.
+- 💼 Scientific Computing / Research Engineering Expert at Turing (since Oct 2026); previously AI Evaluation Fellow at Handshake AI.
+- 🎓 Postgraduate learner at Scaler Neovarsity / Woolf.
 
 ## Core stack
 
@@ -39,7 +41,7 @@ I build production-grade backend systems and own them end to end—from API desi
 
 | Project | Engineering proof | Stack |
 |---|---|---|
-| **[Ops Copilot](https://github.com/Ashu2621/ops-copilot)** | On-call agent with typed tools, sandboxed read-only SQL, two-person refund approval with crash-safe idempotent refunds, PII redaction, HMAC webhooks, 143 tests and 16 scored evals. [Live demo](https://ops-copilot-26od.onrender.com). | TypeScript, LangGraph, MCP |
+| **[Ops Copilot](https://github.com/Ashu2621/ops-copilot)** | On-call agent with typed tools, sandboxed read-only SQL, two-person refund approval with crash-safe idempotent refunds, PII redaction, HMAC webhooks, 152 tests and 16 scored evals. [Live demo](https://ops-copilot-26od.onrender.com). | TypeScript, LangGraph, MCP |
 | **[Weather Advisory Bot](https://github.com/Ashu2621/weather-advisory-bot)** | Agent that answers only from written safety policies, with a guard against invented numbers; runs as multiple replicas on Postgres and Redis, load-tested, with Prometheus alerts and nightly live evals against the [live demo](https://weather-advisory-bot-5evh.onrender.com). | Python, LangGraph, FastAPI |
 | **[LMOps](https://github.com/Ashu2621/lmops)** | Decoder-only language model built from scratch with KV-cache parity, verified ONNX/TorchScript export, and continuous-batching serving (6.9× throughput at 16 concurrent requests), 150 tests. [Live API](https://lmops-rc2c.onrender.com/docs). | Python, PyTorch, FastAPI |
 | **[Auction Core](https://github.com/Ashu2621/auction-core)** | Atomic bidding with row locks, idempotency, anti-sniping, proxy bids, and payment retry handling. | TypeScript, PostgreSQL, Redis |
